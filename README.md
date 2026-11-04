@@ -17,7 +17,7 @@
 Hi, I'm **Wenjie**, an AI application and agent developer. I build **AI Agents, Agent Runtimes and AI-powered applications** — and I care about the whole loop that makes an agent actually work in production: a solid runtime &amp; harness, well-engineered context, reliable tool calling, and the observability &amp; evals to prove it.
 
 - 🔭 I'm currently building agent runtimes and AI-powered applications
-- 🌱 Active contributor to **Apache Magpie** (Incubating), **Apache Airflow** and 10+ open-source AI projects — **22+ PRs, 8 merged** and counting
+- 🌱 Active contributor to **OpenHands**, **Apache Magpie** (Incubating), **Apache Airflow** and 10+ open-source AI projects — **60 PRs, 36 merged** and counting
 - 💬 Ask me about **agents, tool calling &amp; MCP, context engineering, RAG, Text-to-SQL**
 - 📫 How to reach me: [liwenjie043@gmail.com](mailto:liwenjie043@gmail.com)
 
@@ -38,7 +38,7 @@ Hi, I'm **Wenjie**, an AI application and agent developer. I build **AI Agents, 
 
 ### 🚀 Open Source
 
-**22+ PRs across the AI agent ecosystem** — framework, runtime security, tool calling, memory, and application layers:
+**60 PRs across the AI agent ecosystem** — framework, runtime security, tool calling, memory, and application layers:
 
 | Project | What it is | My contribution |
 | --- | --- | --- |
@@ -48,6 +48,7 @@ Hi, I'm **Wenjie**, an AI application and agent developer. I build **AI Agents, 
 | 💬 [**LibreChat**](https://github.com/LibreChat-AI/LibreChat) | Open-source AI chat app with multi-provider support | [#16409](https://github.com/LibreChat-AI/LibreChat/pull/16409) — generate titles for Open Responses API conversations (shared-service refactor + 12 tests) |
 | 💾 [**mem0**](https://github.com/mem0ai/mem0) | Memory layer for AI agents and apps | [#7419](https://github.com/mem0ai/mem0/pull/7419) — LLM provider `base_url` docs master list · [#7431](https://github.com/mem0ai/mem0/pull/7431) — AWS Bedrock Converse response parsing fix |
 | 🚁 [**Apache Airflow**](https://github.com/apache/airflow) | Workflow orchestration platform | [#75029](https://github.com/apache/airflow/pull/75029) — fix log-event key collisions (`target`/`msg`) in the task-log supervisor that could escape the loop and leave tasks orphaned · reviewer-**approved**; review-fix (parametrized regression test) pushed and **CI fully green** (95 checks, 0 failures), awaiting merge |
+| 🙌 [**OpenHands**](https://github.com/OpenHands/OpenHands) | AI-driven development platform: Canvas UI, Docker runtime and agent-server backend | [#19275](https://github.com/OpenHands/OpenHands/pull/19275) — make the Docker entrypoint exit non-zero when the agent-server stops answering, so a restart policy can actually recover the stack (status-preserving `EXIT` trap + `/dev/tcp` liveness probe, 6 new regression tests) · [#19277](https://github.com/OpenHands/OpenHands/pull/19277) — `Ctrl/Cmd+Shift+S` toggle for the conversation sidebar (11 tests, before/after screenshots) · both in review |
 
 <details>
 <summary>📈 More contributions</summary>
