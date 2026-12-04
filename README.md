@@ -17,7 +17,7 @@
 Hi, I'm **Wenjie**, an AI application and agent developer. I build **AI Agents, Agent Runtimes and AI-powered applications** — and I care about the whole loop that makes an agent actually work in production: a solid runtime &amp; harness, well-engineered context, reliable tool calling, and the observability &amp; evals to prove it.
 
 - 🔭 I'm currently building agent runtimes and AI-powered applications
-- 🌱 Active contributor to **OpenHands**, **Apache Magpie** (Incubating), **Apache Airflow** and 10+ open-source AI projects — **64 PRs, 39 merged** and counting
+- 🌱 Active contributor to **Apache Magpie**, **Apache Airflow**, **OpenClaw**, **ByteDance DeerFlow** and other open-source projects — **83 PRs, 48 merged** and counting.
 - 💬 Ask me about **agents, tool calling &amp; MCP, context engineering, RAG, Text-to-SQL**
 - 📫 How to reach me: [liwenjie043@gmail.com](mailto:liwenjie043@gmail.com)
 
@@ -38,11 +38,11 @@ Hi, I'm **Wenjie**, an AI application and agent developer. I build **AI Agents, 
 
 ### 🚀 Open Source
 
-**64 PRs across the AI agent ecosystem** — framework, runtime security, tool calling, memory, and application layers:
+**83 PRs across the AI agent ecosystem** — framework, runtime security, tool calling, memory, and application layers:
 
 | Project | What it is | My contribution |
 | --- | --- | --- |
-| 🐦 [**Apache Magpie**](https://github.com/apache/magpie) *(Incubating)* | AI assistant framework that helps open-source maintainers triage issues, mentor contributors and draft docs | Contributor — **21 PRs, 19 merged** ([#1390](https://github.com/apache/magpie/pull/1390), [#1446](https://github.com/apache/magpie/pull/1446), [#1673](https://github.com/apache/magpie/pull/1673) among them): make the setup pre-flight read each agent harness's own plugin listing instead of probing all of them (29 files, +~700 lines, two upstream conflict resolutions, 12/12 CI green before merge); trim the issue/PR-triage skill families; harden stats against untrusted timestamps; add Maven artifact verification to release checks |
+| 🐦 [**Apache Magpie**](https://github.com/apache/magpie) | AI assistant framework that helps open-source maintainers triage issues, mentor contributors and draft docs | Contributor — **30 PRs, 28 merged** ([#1390](https://github.com/apache/magpie/pull/1390), [#1446](https://github.com/apache/magpie/pull/1446), [#1673](https://github.com/apache/magpie/pull/1673) among them): make the setup pre-flight read each agent harness's own plugin listing instead of probing all of them (29 files, +~700 lines, two upstream conflict resolutions, 12/12 CI green before merge); trim the issue/PR-triage skill families; harden stats against untrusted timestamps; add Maven artifact verification to release checks |
 | 🧠 [**Agno**](https://github.com/agno-agi/agno) | Full-stack framework for building multi-modal agents | [#10600](https://github.com/agno-agi/agno/pull/10600) — reject forged tool continuations and enforce the approval gate on `/continue`, with regression tests |
 | 🌐 [**browser-use**](https://github.com/browser-use/browser-use) | Lets AI agents drive web browsers | [#5919](https://github.com/browser-use/browser-use/pull/5919) — support JSON Schema type arrays (e.g. `["string", "null"]`) in tool schema conversion |
 | 💬 [**LibreChat**](https://github.com/LibreChat-AI/LibreChat) | Open-source AI chat app with multi-provider support | [#16409](https://github.com/LibreChat-AI/LibreChat/pull/16409) — generate titles for Open Responses API conversations (shared-service refactor + 12 tests) |
@@ -107,3 +107,4 @@ Hi, I'm **Wenjie**, an AI application and agent developer. I build **AI Agents, 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,50:0a66c2,100:00c4ff&height=120&section=footer" alt="footer" />
+
